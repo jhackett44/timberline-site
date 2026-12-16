@@ -508,6 +508,19 @@
       letter-spacing: 0.04em;
     }
 
+    .area-stat-src {
+      margin-top: 6px;
+      font-size: 10.5px;
+      color: var(--teal-light);
+      opacity: 0.8;
+      line-height: 1.4;
+    }
+
+    .area-stat-src a {
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
     @media (max-width: 768px) {
       .area-top { grid-template-columns: 1fr; gap: 1.5rem; }
       .area-stats { grid-template-columns: 1fr; gap: 0; }
@@ -981,7 +994,8 @@
       </div>
       <div class="area-stat">
         <div class="area-stat-num">500+</div>
-        <div class="area-stat-label">Food trucks in Portland</div>
+        <div class="area-stat-label">Food trucks and carts in Portland</div>
+        <div class="area-stat-src">Source: <a href="https://www.travelportland.com/food-carts/" target="_blank" rel="noopener">Travel Portland</a></div>
       </div>
     </div>
   </section>
