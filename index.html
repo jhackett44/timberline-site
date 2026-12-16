@@ -228,6 +228,19 @@
       line-height: 1.5;
     }
 
+    .credbar .ssrc {
+      margin-top: 6px;
+      font-size: 10.5px;
+      color: var(--muted);
+      line-height: 1.4;
+    }
+
+    .credbar .ssrc a {
+      color: var(--teal);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
     @media (max-width: 768px) {
       .credbar {
         grid-template-columns: 1fr 1fr;
@@ -834,20 +847,24 @@
     <!-- STAT BAR -->
   <div class="credbar">
     <div class="credbar-item">
-      <div class="statnum">57%</div>
-      <div class="sval">of restaurant fires start with cooking equipment</div>
+      <div class="statnum">64%</div>
+      <div class="sval">of restaurant fires are caused by cooking</div>
+      <div class="ssrc">Source: <a href="https://usfa.fema.gov/statistics/reports/where-fires-occur/snapshot-restaurant.html" target="_blank" rel="noopener">U.S. Fire Administration, restaurant fires 2011 to 2013</a></div>
     </div>
     <div class="credbar-item">
-      <div class="statnum">21%</div>
-      <div class="sval">of fires trace back to poorly cleaned hoods and ducts</div>
+      <div class="statnum">$23,000</div>
+      <div class="sval">average loss per restaurant fire</div>
+      <div class="ssrc">Source: <a href="https://usfa.fema.gov/statistics/reports/where-fires-occur/snapshot-restaurant.html" target="_blank" rel="noopener">U.S. Fire Administration, restaurant fires 2011 to 2013</a></div>
     </div>
     <div class="credbar-item">
-      <div class="statnum">93%</div>
-      <div class="sval">of fire deaths occur once a fire spreads past its early stage</div>
+      <div class="statnum">Top 4</div>
+      <div class="sval">costliest restaurant insurance claims include fire (2021 to 2024)</div>
+      <div class="ssrc">Source: <a href="https://nextinsurance.com/blog/restaurant-insurance-claims-report" target="_blank" rel="noopener">NEXT Insurance, December 2024</a></div>
     </div>
     <div class="credbar-item">
       <div class="statnum">2x</div>
-      <div class="sval">yearly inspections required under Oregon law</div>
+      <div class="sval">a year: Portland Fire Code requires suppression systems to be serviced every six months</div>
+      <div class="ssrc">Source: Portland Fire Code 904.11.6.2</div>
     </div>
   </div>
   <hr>
