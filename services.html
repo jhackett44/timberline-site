@@ -267,6 +267,48 @@
       color: var(--copper);
     }
 
+    /* ── PRICES ── */
+    .service-right p.price-lead {
+      border-left: 2px solid var(--copper);
+      padding-left: 1.25rem;
+    }
+
+    .price-lead strong {
+      color: var(--fir);
+      font-weight: 500;
+    }
+
+    .addon-list {
+      list-style: none;
+      margin-bottom: 1.5rem;
+    }
+
+    .addon-list li {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1.5rem;
+      padding: 0.85rem 0;
+      border-bottom: 0.5px solid var(--dim);
+      font-size: 15px;
+      font-weight: 400;
+      color: var(--fir);
+      line-height: 1.5;
+    }
+
+    .addon-list li:first-child { border-top: 0.5px solid var(--dim); }
+
+    .addon-list .amt {
+      color: var(--copper);
+      font-weight: 500;
+      white-space: nowrap;
+    }
+
+    .service-right p.price-note {
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
     /* ── JUMP NAV + CATEGORY HEADERS ── */
     .jump-nav { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem; }
     .jump-nav a { font-size: 11px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; border: 0.5px solid rgba(122,173,173,0.45); color: var(--teal-light); padding: 10px 20px; transition: background 0.15s, color 0.15s, border-color 0.15s; }
@@ -738,11 +780,12 @@
         <div class="service-num">01</div>
         <div class="eyebrow-sm">Inspection</div>
         <h2>Semi-annual inspection</h2>
-        <!-- FLAG: update price range after field experience -->
+        <div class="service-price">$325 per hood system</div>
       </div>
       <div class="service-right">
         <p>The fire code requires suppression systems in commercial kitchens to be inspected every six months, and again after any activation. We test the full system and give you a signed report on every finding.</p>
-        <p>A typical single-hood kitchen takes about an hour. Larger kitchens take longer. We work around your schedule so your line stays running.</p>
+        <p>We work around your schedule so your line stays running.</p>
+        <p class="price-lead"><strong>Restaurant hood system: $325.</strong> That covers the site visit ($60 value), the full inspection, up to 4 fusible links, tamper seals, a new service tag, and your signed report. It also covers the yearly inspection of up to 2 extinguishers in your kitchen.</p>
         <div class="includes-label">What's included</div>
         <ul class="includes-list">
           <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Visual check of all nozzles and blow-off caps</li>
@@ -755,6 +798,15 @@
           <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Review of service history and tag</li>
           <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Updated service tag and signed report</li>
         </ul>
+        <div class="includes-label" style="margin-top: 2rem;">Add-ons</div>
+        <ul class="addon-list">
+          <li><span>Additional tank on the same system</span><span class="amt">$100</span></li>
+          <li><span>Additional system, same visit</span><span class="amt">$175</span></li>
+          <li><span>Fusible links beyond the first 4</span><span class="amt">$15 each</span></li>
+          <li><span>Extinguisher annual service beyond the first 2</span><span class="amt">$15 each</span></li>
+          <li><span>Reinspection after repairs</span><span class="amt">$75</span></li>
+        </ul>
+        <p class="price-note">Fire department filing fees, where your jurisdiction charges one, are passed through at cost.</p>
       </div>
     </div>
   </section>
@@ -768,11 +820,12 @@
         <div class="service-num">02</div>
         <div class="eyebrow-sm">Service</div>
         <h2>System service</h2>
-        <!-- FLAG: update price range after field experience -->
+        <div class="service-price">Labor $135 per hour</div>
       </div>
       <div class="service-right">
         <p>Inspection tells you what's wrong. Service fixes it. We handle standard service items on the same visit when we can.</p>
         <p>We'll walk you through what needs replacing and why before we do anything. Service items are billed in addition to the inspection fee.</p>
+        <p class="price-lead"><strong>Repair labor: $135 per hour.</strong> Parts are quoted before we start.</p>
         <div class="includes-label">What's included</div>
         <ul class="includes-list">
           <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Fusible links replaced at every service visit</li>
@@ -822,11 +875,12 @@
         <div class="service-num">04</div>
         <div class="eyebrow-sm">Mobile kitchens</div>
         <h2>Food truck inspections</h2>
-        <!-- FLAG: update price range after field experience -->
+        <div class="service-price">$150 all in</div>
       </div>
       <div class="service-right">
         <p>Food trucks in Portland follow the same suppression rules as fixed kitchens. Mobile kitchens just have tighter spaces and different access, so you want a technician who's comfortable working in them.</p>
         <p>We work directly with Portland's food truck community and know the mobile food unit permitting process.</p>
+        <p class="price-lead"><strong>Food truck inspection: $150.</strong> One price covers the site visit ($60 value), the inspection, fusible links, tamper seals, up to 2 extinguishers on the truck, your tag, and a signed report formatted for permitting.</p>
         <div class="includes-label">What's included</div>
         <ul class="includes-list">
           <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>All standard inspection items</li>
@@ -905,11 +959,13 @@
         <div class="service-num">05</div>
         <div class="eyebrow-sm">Extinguishers</div>
         <h2>Annual service and sales</h2>
-        <!-- FLAG: update price range after field experience -->
+        <div class="service-price">$15 per extinguisher</div>
       </div>
       <div class="service-right">
         <p>NFPA 10 requires a quick check every month and a full maintenance exam at least once a year by a certified technician.</p>
         <p>Your staff can handle the monthly check. We handle the annual exam and tag every unit. When we're already on site for your suppression system, we can service your extinguishers on the same visit.</p>
+        <p class="price-lead"><strong>Annual service: $15 per extinguisher.</strong> That's the yearly exam and tag. Hood customers get the first 2 kitchen extinguishers included with their inspection. Recharges and replacements are quoted before we do them.</p>
+        <p class="price-note">Extinguisher-only visits have a $75 minimum.</p>
         <div class="includes-label">What's included</div>
         <ul class="includes-list">
           <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Annual maintenance exam per NFPA 10 and the manufacturer's service manual</li>
