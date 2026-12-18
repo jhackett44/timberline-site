@@ -133,6 +133,12 @@
       line-height: 1.75;
     }
 
+    .page-header p.page-updated {
+      font-size: 13px;
+      margin-top: 1rem;
+      letter-spacing: 0.02em;
+    }
+
     /* ── CONTACT MAIN ── */
     .contact-main {
       padding: 7rem 4rem;
@@ -330,10 +336,14 @@
 
     .form-submit:hover { background: var(--slate); }
 
-    /* FLAG: wire up form to a real form handler before going live.
-       Recommended options: Formspree (formspree.io, free tier available)
-       or Netlify Forms if you ever move hosting.
-       Add action="https://formspree.io/f/YOUR_ID" method="POST" to the form tag. */
+    .form-error {
+      margin-top: 1rem;
+      font-size: 14px;
+      line-height: 1.7;
+      color: #8A3B2A;
+    }
+
+    .form-sub a, .form-error a { text-decoration: underline; }
 
     /* ── WHAT TO EXPECT ── */
     .expect-section {
@@ -483,6 +493,7 @@
     <div class="eyebrow">Get in touch</div>
     <h1>Let's get your kitchen on the schedule.</h1>
     <p>Call, email, or fill out the form and we'll get back to you within one business day.</p>
+    <p class="page-updated">Last updated <time datetime="2026-12-18">December 18, 2026</time>.</p>
   </div>
 
   <!-- CONTACT MAIN -->
@@ -504,7 +515,7 @@
           <div>
 
             <div class="contact-method-label">Phone</div>
-            <div class="contact-method-val">(503) 828-1460</div>
+            <div class="contact-method-val"><a href="tel:+15038281460">(503) 828-1460</a></div>
             <div class="contact-method-note">Call or text anytime</div>
           </div>
         </div>
@@ -518,7 +529,7 @@
           <div>
           
             <div class="contact-method-label">Email</div>
-            <div class="contact-method-val">hello@timberlinefiresystems.com</div>
+            <div class="contact-method-val"><a href="mailto:hello@timberlinefiresystems.com">hello@timberlinefiresystems.com</a></div>
             <div class="contact-method-note">We respond within one business day</div>
           </div>
         </div>
@@ -549,9 +560,9 @@
       <div class="form-heading">Schedule an inspection</div>
       <div class="form-sub">Tell us a bit about your kitchen and we'll be in touch to confirm a time.</div>
 
-      <!-- FLAG: wire up to Formspree or similar before going live.
-           Add action="https://formspree.io/f/YOUR_ID" method="POST" to the form tag -->
       <form action="https://formspree.io/f/xoeawnwp" method="POST">
+        <input type="hidden" name="_subject" value="New inquiry from timberlinefiresystems.com">
+        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
         <div class="form-row">
           <div class="form-group">
             <label for="first-name">First name</label>
@@ -639,5 +650,6 @@
     </div>
   </footer>
 
+  <script src="track.js" defer></script>
 </body>
 </html>

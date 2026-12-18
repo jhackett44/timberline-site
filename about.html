@@ -143,6 +143,12 @@
       line-height: 1.75;
     }
 
+    .page-header p.page-updated {
+      font-size: 13px;
+      margin-top: 1rem;
+      letter-spacing: 0.02em;
+    }
+
     /* ── SHARED ── */
     hr { border: none; border-top: 0.5px solid var(--dim); margin: 0 4rem; }
 
@@ -643,6 +649,7 @@
       <div class="eyebrow">Our story</div>
       <h1>Built by someone who's worked in the kitchens we inspect.</h1>
       <p>Nearly a decade in commercial kitchens. Over twenty years running a business. We understand what it costs when operations stop.</p>
+      <p class="page-updated">Last updated <time datetime="2026-12-18">December 18, 2026</time>.</p>
     </div>
   </div>
 
@@ -816,9 +823,8 @@
           </svg>
         </div>
         <div>
-          <!-- FLAG: replace with real phone number before going live -->
           <div class="clabel">Phone</div>
-          <div class="cval">(503) 828-1460</div>
+          <div class="cval"><a href="tel:+15038281460">(503) 828-1460</a></div>
         </div>
       </div>
       <div class="cta-contact-row">
@@ -829,9 +835,8 @@
           </svg>
         </div>
         <div>
-          <!-- FLAG: replace with real email before going live -->
           <div class="clabel">Email</div>
-          <div class="cval">hello@timberlinefiresystems.com</div>
+          <div class="cval"><a href="mailto:hello@timberlinefiresystems.com">hello@timberlinefiresystems.com</a></div>
         </div>
       </div>
       <a href="contact.html" class="cta-btn">Schedule an inspection</a>
@@ -855,5 +860,6 @@
     </div>
   </footer>
 
+  <script src="track.js" defer></script>
 </body>
 </html>
