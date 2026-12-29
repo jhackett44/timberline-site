@@ -243,6 +243,8 @@
     }
 
     .btn-primary:hover { background: var(--slate); }
+    .btn-call { font-size: 11px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; border: 1px solid var(--fir); color: var(--fir); padding: 11px 20px; display: inline-block; width: 100%; text-align: center; margin-top: 10px; transition: background 0.15s, color 0.15s; }
+    .btn-call:hover { background: var(--fir); color: var(--white); }
 
     .sidebar-related h3 {
       font-size: 11px;
@@ -445,6 +447,7 @@
         <h3>Due for an inspection?</h3>
         <p>We serve restaurants and food trucks throughout the Portland metro. Call or email to get on the schedule.</p>
         <a href="../contact.html" class="btn-primary">Schedule an inspection</a>
+        <a href="tel:+15038281460" class="btn-call">Call (503) 828-1460</a>
       </div>
 
       <div class="sidebar-card sidebar-related">
@@ -474,9 +477,8 @@
           </svg>
         </div>
         <div>
-          <!-- FLAG: replace with real phone number before going live -->
           <div class="clabel">Phone</div>
-          <div class="cval">(503) 828-1460</div>
+          <div class="cval"><a href="tel:+15038281460">(503) 828-1460</a></div>
         </div>
       </div>
       <div class="cta-contact-row">
@@ -487,9 +489,8 @@
           </svg>
         </div>
         <div>
-          <!-- FLAG: replace with real email before going live -->
           <div class="clabel">Email</div>
-          <div class="cval">hello@timberlinefiresystems.com</div>
+          <div class="cval"><a href="mailto:hello@timberlinefiresystems.com">hello@timberlinefiresystems.com</a></div>
         </div>
       </div>
     </div>
@@ -505,6 +506,8 @@
       <a href="../contact.html">Contact</a>
     </div>
   </footer>
+
+  <script src="../track.js" defer></script>
 
 </body>
 </html>
